@@ -1,4 +1,8 @@
-# South Sudan Agricultural Marketplace (SSAM) — Website
+# ToDayJokesWebApp
+
+This repository contains the original ASP.NET Core jokes application and a South Sudan Agricultural Marketplace (SSAM) React application.
+
+## South Sudan Agricultural Marketplace (SSAM)
 
 A web-first marketplace concept connecting agricultural farmers and suppliers in South Sudan with international buyers.
 
